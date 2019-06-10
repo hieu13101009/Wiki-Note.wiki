@@ -11,10 +11,10 @@
  * [x]Add a new todo into the todos array, with done: false
  * [x]Show the todos in a list
  * [x]Clear the form after the form submitted
- * []Check done on a todo to mark it as done
- * []Show a line through the todo text
- * []Add a button to remove a todo
- * []Add a button to mark all todos as done
+ * [x]Check done on a todo to mark it as done
+ * [x]Show a line through the todo text
+ * [x]Add a button to remove a todo
+ * [x]Add a button to mark all todos as done
  * []What are components?
  * []What are props?
  * []Create a TodoList Component
