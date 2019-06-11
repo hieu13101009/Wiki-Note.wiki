@@ -222,7 +222,7 @@ export default App;
 import React, { Component } from 'react';
 import './App.css';
 
-class App extends Component {
+class App extends Component { 
   constructor() {
     super();
     this.state = {
@@ -317,6 +317,42 @@ class App extends Component {
 }
 
 export default App;
+```
+# Review tổng
+```
+// Chúng ta có 1 component gọi là App
+// Và có state trên đó
+// Nó có message, cái nơi chứa tiêu đề in ra page
+// Nó có newTodo property, nơi ghi những the curen value của form
+// Nó có array về todos, mỗi todos có title và done property
+// Chúng ta có 1 vài event
+// newTodoChanged() được call, khi mà input value từ form thay đổi.
+// Show, khi nó thay đổi. Chúng ta được update state. Chúng ta set newTodo, cái value cuối cùng mà người dùng nhập vào.
+// Chúng ta có formSubmitted() và preventDfault() là làm động tác về xử lý js, việc ngăn chặn form nhập.
+// Và set state ở đây, 1 việc làm là, set newTodo:'' để nó clear sau khi người dùng nhập vào,
+// Rồi chúng ta update todos 1 array mới, với nhưng todo đã có và rồi 1 array todo mới sẽ được hiển thị ra ở cuối array.
+// toggleTodoDone() tạo ra 1 copy array, coppy đống index trong array, rồi update done property trong đống index đó.
+// basicly: đoạn spressss sẽ lấy hết hiện hữu property, add chúng vào object, và khi việc đó xong.
+// Khi mà có done property, nó sẽ được overwriten cho value mà done đang sử hữu.
+// removeTodo() sẽ coppy array, rồi splice cái array, sau khi modifine(sửa đổi), nhả ra đống được copy, cho ra được index
+// rồi update state tobe a new array, cái mà nó thiếu index được loại ra.
+// allDone() map over todo, để tạo ra new array, và mỗi todo nằm trong array đó với mỗi property, nhưng done là true hết
+// Còn lại là View
+// display message ở top
+// ta có form với onSubmit event, chúng ta dùng fat arorw ở đây đỡ phải bind, that ways khi mà function được gọi bên trong function
+// khi mà this sử dụng.
+// ta có input event, khi mà user enter the value, event khai hỏa, và update state
+// và setting the value of this input, tobe the value on state
+// every time, the input value thay đổi, function được gọi, it get update cho state, when you update state, the render function sẽ run again, khi render function sẽ run again, value sẽ là value cuối cùng khi mà chúng ta setstate, khi mà trước chúng ta render.
+// có 1 nút all done, you click that, it's create a coppy of the array, and then copy every object, setting done thành true hết.
+//Rồi chúng ta dùng hàm map, cho array from state, to create new list items, for every thing inside that state
+// element trong map luôn cần key.
+// everry todo has input box, and we have một event, khi input box check changed, nó gọi hàm toggleTodoDone(), passing the index of todo we want to set it done
+// we fine that todo, create the coppy and update the property
+// and we all so, binding the check value tobe the done property
+// so went we set state tobe done, this rerender rồi show us checked.
+// bind to the other style kiểu dùng className
+// Cuối cùng có 1 remove  button, với việc just pass index of the todo. that how we put around of the array.
 ```
  * []What are components?
  * []What are props?
