@@ -343,7 +343,8 @@ export default App;
 // khi mà this sử dụng.
 // ta có input event, khi mà user enter the value, event khai hỏa, và update state
 // và setting the value of this input, tobe the value on state
-// every time, the input value thay đổi, function được gọi, it get update cho state, when you update state, the render function sẽ run again, khi render function sẽ run again, value sẽ là value cuối cùng khi mà chúng ta setstate, khi mà trước chúng ta render.
+// every time, the input value thay đổi, function được gọi, it get update cho state, when you update state, the render function sẽ run again, 
+// khi render function sẽ run again, value sẽ là value cuối cùng khi mà chúng ta setstate, khi mà trước chúng ta render.
 // có 1 nút all done, you click that, it's create a coppy of the array, and then copy every object, setting done thành true hết.
 //Rồi chúng ta dùng hàm map, cho array from state, to create new list items, for every thing inside that state
 // element trong map luôn cần key.
