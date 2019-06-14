@@ -24,5 +24,16 @@ logging (log, ghi nhật ký, lưu lịch sử)
 - Proxy and tunnedling(đường hầm): Servers or clients thường dấu IP address. HTTP requests then go through proxies to cross this network barrier. Not all proxies are HTTP proxies.
 - Sessions: Sử dụng HTTPcookies.
 
+### HTTP flow
+- Open TCP connection
+- Gửi HTTP message
+- Read the response sent by the server
+- Close hoặc re-use for another requests.
 
+### HTTP Message
+- Requests: Method, Path, version of the protocol, headers
+- Responses: version of the protocol, Status code, Status message, headers.
+
+### API dựa trên HTTP:
+- Có vài kiểu, nhưng vẫn dựa trên Event.
 
