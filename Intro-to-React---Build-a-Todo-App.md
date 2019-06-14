@@ -327,10 +327,10 @@ export default App;
 // Nó có array về todos, mỗi todos có title và done property
 // Chúng ta có 1 vài event
 // newTodoChanged() được call, khi mà input value từ form thay đổi.
-// Show, khi nó thay đổi. Chúng ta được update state. Chúng ta set newTodo, cái value cuối cùng mà người dùng nhập vào.
+// So, khi nó thay đổi. Chúng ta được update state. Chúng ta set newTodo, cái value cuối cùng mà người dùng nhập vào.
 // Chúng ta có formSubmitted() và preventDfault() là làm động tác về xử lý js, việc ngăn chặn form nhập.
 // Và set state ở đây, 1 việc làm là, set newTodo:'' để nó clear sau khi người dùng nhập vào,
-// Rồi chúng ta update todos 1 array mới, với nhưng todo đã có và rồi 1 array todo mới sẽ được hiển thị ra ở cuối array.
+// Rồi chúng ta update todos 1 array mới, với nhữngtodo đã có và rồi 1 array todo mới sẽ được hiển thị ra ở cuối array.
 // toggleTodoDone() tạo ra 1 copy array, coppy đống index trong array, rồi update done property trong đống index đó.
 // basicly: đoạn spressss sẽ lấy hết hiện hữu property, add chúng vào object, và khi việc đó xong.
 // Khi mà có done property, nó sẽ được overwriten cho value mà done đang sử hữu.
