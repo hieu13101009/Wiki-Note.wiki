@@ -34,6 +34,13 @@ logging (log, ghi nhật ký, lưu lịch sử)
 - Requests: Method, Path, version of the protocol, headers
 - Responses: version of the protocol, Status code, Status message, headers.
 
-### API dựa trên HTTP:
-- Có vài kiểu, nhưng vẫn dựa trên Event.
+### Syntax of Uniform Resource Identifiers (URIs)
+- Scheme or protocol : http://
+- Authority : www.example.com
+- Port: :80
+- Path: /path/to/myfile.html
+- Query: ?key1=value1&key2=value2
+- Fragment: #SomewhereInTheDocument
+
+
 
