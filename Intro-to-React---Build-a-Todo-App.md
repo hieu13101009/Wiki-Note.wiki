@@ -361,8 +361,8 @@ spread 1 obj, 1 array, binding hoặc dùng fat arow function, class key word, t
 binding the style,
 ```
 
- * []What are components?
- * []What are props?
+ * [x]What are components?
+ * [x]What are props?
  * []Create a TodoList Component
  * []Pass the todo array down with props
  * []Pass the mark done function down with props
@@ -371,5 +371,5 @@ binding the style,
  * []Pass the todo down with props
  * []Pass the mark done function down with props
  * []Pass the remove todo function down with props
- * []Create a Form Component
- * []Pass the add todo function down with props
+ * [x]Create a Form Component
+ * []xPass the add todo function down with props
