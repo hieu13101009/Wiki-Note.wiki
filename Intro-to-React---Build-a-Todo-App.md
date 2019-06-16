@@ -355,6 +355,12 @@ export default App;
 // bind to the other style kiểu dùng className
 // Cuối cùng có 1 remove  button, với việc just pass index of the todo. that how we put around of the array.
 ```
+# Nhiều concept 
+```
+spread 1 obj, 1 array, binding hoặc dùng fat arow function, class key word, tất cả đều là javascript using with react.
+binding the style,
+```
+
  * []What are components?
  * []What are props?
  * []Create a TodoList Component
