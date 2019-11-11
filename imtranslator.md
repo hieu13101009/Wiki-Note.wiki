@@ -1,0 +1,1 @@
+http://imtranslator.net/Translator-for-Chrome-Imtranslator.asp
