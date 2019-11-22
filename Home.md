@@ -14,13 +14,13 @@
 ### Backend
 
 - [FuelPHP](fuelphp)
-- [Nodejs][Nodejs
+- [Nodejs][Nodejs]
 - ...
 
 ### Frontend
 
 - [Reactjs](Reactjs)
-- [Vuejs][vuejs]
+- [Vuejs](vuejs)
 - ...
 
 ### tool
