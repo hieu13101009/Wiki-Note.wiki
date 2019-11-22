@@ -7,22 +7,21 @@
 
 - [Vagrant](vagrant)
 - [Docker](docker)
-- [install LEMP Stack gồm nginx, mariadb, php](install LEMP Stack gồm nginx, mariadb, php)
-- [Mysql workbench](mysql workbench)
+- [LEMPStack](LEMPStack)
+- [Mysql_workbench](mysql_workbench)
 - ...
 
 ### Backend
 
 - [FuelPHP](fuelphp)
+- [Nodejs][Nodejs
 - ...
 
 ### Frontend
 
 - [Reactjs](Reactjs)
+- [Vuejs][vuejs]
 - ...
-
-### NEXT
-- [HTTP](HTTP)
 
 ### tool
 - [imtranslator](imtranslator)
