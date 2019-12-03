@@ -27,5 +27,6 @@
 ### React Native
 - [try_NativeBase](try_NativeBase)
 - [Todolist-func-component](Todolist-func-component)
+- [Redux-todo-func-component](Redux-todo-func-component)
 ### tool
 - [imtranslator](imtranslator)
