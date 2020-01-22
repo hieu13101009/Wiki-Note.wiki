@@ -1,3 +1,4 @@
+```
 - Search pattein
 
 meta-character: 
@@ -103,7 +104,7 @@ Mục tiêu là cách nó nhóm bằng () để tạo ra group rồi chuẩn b�
 	\[(.*?)]\(http.*?)\)
 	
 
-
+```
 
 
 
