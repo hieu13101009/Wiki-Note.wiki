@@ -34,7 +34,7 @@ meta-character:
 	colou?rs?
 
 
-- position:
+- Position:
 
 	^ - begining of line
 	$ - end
@@ -50,7 +50,7 @@ meta-character:
 --------------------------------------------------------------------------------------------------------------------------------------------
 
 
-- char-class:
+- Char-class:
 
 	chơi với ->	[]
 	
@@ -128,6 +128,12 @@ Mục tiêu là cách nó nhóm bằng () để tạo ra group rồi chuẩn b�
 	dùng g vào để quét hết, global
 	i để case insensitive không phân biệt chữ hoa chữ thường, ngoại trừ [a-zA-Z]
 	thử Capturing Groups sao ??????? nhớ gỡ g ra mới chơi được. (hoặc đọc tiếp dưới)
+
+
+
+
+
+
 
 
 ```
