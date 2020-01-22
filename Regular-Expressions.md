@@ -102,16 +102,32 @@ Mục tiêu là cách nó nhóm bằng () để tạo ra group rồi chuẩn b�
 	\[.*?\] để lấy những phần thuộc [], cho đến cái n có thêm thì nó thì lấy trong [], còn lại không.
 	
 	\[(.*?)]\(http.*?)\)
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+- Back References
+
+	tìm các từ nào bị lặp nằm cạnh nhau
+
+	\b(\w+)\s\1\b
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+- regexp với js :
+
+	var s = "hello"
+	var r = /hello/
+	new string("___");
+	newRegExp("__");
+	str.indexOf()
+	str.length
+	r.test(); (r ở đây là regex)
+	str.match(cho regex vào đây) common
 	
+	test() 
+	str.match()
+	dùng g vào để quét hết, global
+	i để case insensitive không phân biệt chữ hoa chữ thường, ngoại trừ [a-zA-Z]
+	thử Capturing Groups sao ??????? nhớ gỡ g ra mới chơi được. (hoặc đọc tiếp dưới)
+
 
 ```
-
-
-
-
-
-
-
-
-
-
