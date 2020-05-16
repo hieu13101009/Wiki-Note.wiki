@@ -6,13 +6,10 @@
 
 - [Vagrant](vagrant)
 - [Docker](docker)
-- [LEMPStack](LEMPStack)
-- [Mysql_workbench](mysql_workbench)
 - ...
 
 ### Backend
 
-- [FuelPHP](fuelphp)
 - [Nodejs](Nodejs)
 - ...
 
@@ -28,6 +25,6 @@
 - [Todolist-func-component](Todolist-func-component)
 - [Redux-todo-func-component](Redux-todo-func-component)
 
-### orther
+### orther tool
 - [imtranslator](imtranslator)
 - [Regular-Expressions](Regular-Expressions)
