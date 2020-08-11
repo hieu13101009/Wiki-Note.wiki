@@ -6,3 +6,8 @@
 - boolean: just there two.
 
 ### Core Types Next Step
+- obj: js obj
+- array: use any[] to back js.
+  + hobbies: ['Sports','Cooking'], can use console.log(hobby.toUpperCase()), but hobby.map() is ERROR.
+- Tuple: Mix type array [2, 'author']
+  + care full wwith position
