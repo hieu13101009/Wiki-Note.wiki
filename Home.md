@@ -28,6 +28,7 @@
 
 - [Reactjs](Reactjs)
 - [Vuejs](vuejs)
+- [AngularJS](AngularJS)
 
 - ...
 
