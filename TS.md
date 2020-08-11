@@ -5,4 +5,4 @@
 - string: All text.
 - boolean: just there two.
 
-### Core Types Deep
+### Core Types Next Step
