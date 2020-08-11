@@ -4,3 +4,5 @@
   + let smt = 5 => smt is number
 - string: All text.
 - boolean: just there two.
+
+### Core Types Deep
