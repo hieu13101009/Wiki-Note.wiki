@@ -15,6 +15,7 @@
 - Enum: use for constant
   + constant for 
 - Any: Freedom
+
 - Union Types: the way runtime check type (number | string or smt)
 - Literal Types: go with union types, send as-number as-string to check.
-- Type Aliases
+- Type Aliases: go with Literal types, for fake name.
