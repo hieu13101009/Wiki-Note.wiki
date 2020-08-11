@@ -10,4 +10,5 @@
 - array: use any[] to back js.
   + hobbies: ['Sports','Cooking'], can use console.log(hobby.toUpperCase()), but hobby.map() is ERROR.
 - Tuple: Mix type array [2, 'author']
-  + care full wwith position
+  + care full with position
+  + push another string to array => not error, if push more than 2 element => error.
