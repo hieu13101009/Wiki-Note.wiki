@@ -2,7 +2,12 @@
 
 → Phân loại công nghệ theo lĩnh vực
 
-### Devops - Servers
+### Training
+
+- [CodeWar](CodeWar)
+- ...
+
+### Langue
 
 - [JS](JS)
 - [TS](TS)
