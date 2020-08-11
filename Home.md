@@ -7,7 +7,7 @@
 - [CodeWar](CodeWar)
 - ...
 
-### Langue
+### Lang
 
 - [JS](JS)
 - [TS](TS)
