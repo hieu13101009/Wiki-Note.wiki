@@ -13,3 +13,6 @@
   + care full with position
   + push another string to array => not error, if push more than 2 element => error.
 - Enum: use for constant
+  + constant for 
+- Any: Freedom
+- Union: the way runtime check type (number | string or smt)
