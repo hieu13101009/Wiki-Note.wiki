@@ -10,6 +10,7 @@
 ### Lang
 
 - [JS](JS)
+- [JavaScript Data Structures](JavaScript Data Structures)
 - [TS](TS)
 - ...
 
