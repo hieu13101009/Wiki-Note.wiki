@@ -24,3 +24,6 @@
 - void: void is notthing. 
 - undefined: undefined.
 - Function Types: make sur function take type and return type.
+- Function Types and Callbacks: 
+- The Unknown Type: more check than any.
+- The Never Type: 
