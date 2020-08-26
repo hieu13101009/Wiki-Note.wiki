@@ -61,6 +61,7 @@ Number('Hello') => NaN
 'string' - 'string' => NaN
 
 [] == 0 => true
+'' == 0 => true
 {} == 0 => unexpected token
 [] + 1 => '1'
 [].toString() => ''
@@ -68,6 +69,20 @@ Number('Hello') => NaN
 
 {} + 1 => 1
 {} + 'hello' => NaN
+const obj = {} => undefined
+obj == 0 => false
+obj.toString() => "[object object]"
+"[object object]" == 0 => false
+obj + 1 => "[object object]1"
+
+1 == '1' => true
+1 === '1' => false
+0 == '' => true
+string(0) => '0'
+
+## Truthy & Falsy
+https://developer.mozilla.org/vi/docs/Tu-dien-thuat-ngu/Truthy
+https://developer.mozilla.org/vi/docs/Tu-dien-thuat-ngu/Falsy
 
 
 
