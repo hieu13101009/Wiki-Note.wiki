@@ -4,6 +4,8 @@
 
 ### Variables and Constants
 
+- var, let, const
+
 ## Work with Oprerators
 
 ## Explore & Use Functions
