@@ -32,3 +32,24 @@ https://www.youtube.com/watch?v=2qDywOS7VAc
 - use function with event
 - Type Conversion (care full with Data Type).
 - Share and reUse function.
+
+
+# Tricky Parts of JavaScript
+https://www.youtube.com/watch?v=tiRhFGnCltw
+
+- Scope & hoisting
+- Primitive & Reference Values
+- Closures
+- Recursion
+- Callbacks (Indirect vs direct functions)
+- Asynchronous Code
+- this
+- Prototypes
+
+# Avoiding JavaScript Type Conversion Issues
+https://www.youtube.com/watch?v=XWNq7XJuwoo
+
+
+
+
+
