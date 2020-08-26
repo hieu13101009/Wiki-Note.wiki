@@ -27,7 +27,7 @@ https://www.youtube.com/watch?v=2qDywOS7VAc
 - how to use "return".
 - use function with event
 - Type Conversion (care full with Data Type).
-- Share and reuse function.
+- Share and reUse function.
 
 
 # Building a Strong Foundation
