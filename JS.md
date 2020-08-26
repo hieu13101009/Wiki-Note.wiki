@@ -7,6 +7,7 @@
 - var, let, const
 
 ## Work with Oprerators
+- +, -, *, /, %, **, =
 
 ## Explore & Use Functions
 
