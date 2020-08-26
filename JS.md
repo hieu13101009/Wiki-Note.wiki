@@ -1,6 +1,5 @@
-https://www.youtube.com/watch?v=2qDywOS7VAc
 # Core Basics
-
+https://www.youtube.com/watch?v=2qDywOS7VAc
 ## Variables & Data Types
 
 ### Variables, Constants, Oprerators
