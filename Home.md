@@ -11,6 +11,7 @@
 
 - [JS](JS)
 - [JS_Algorithms](JS_Algorithms)
+- [JS_Data_Structures](JS_Data_Structures)
 - [TS](TS)
 - ...
 
