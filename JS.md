@@ -2,14 +2,14 @@
 
 ## Variables & Data Types
 
-### Variables and Constants
+### Variables, Constants, Oprerators
 
-- var, let, const
+- var, let, const .
+- +, -, *, /, %, **, = .
 
-## Work with Oprerators
-- +, -, *, /, %, **, =
-
-## Explore & Use Functions
+## Data Types
+- Code run TOP to Bottom.
+- number, string, 
 
 # Building a Strong Foundation
 
