@@ -9,17 +9,20 @@ https://www.youtube.com/watch?v=2qDywOS7VAc
 - +, -, *, /, %, **, = .
 - ++a, a++, --a, a--.
 - -=, +=
+- ''+''
+- \n
+- string + number, ...
 
 ## Data Types
 - Code run TOP to Bottom.
 - number, string, 
 - `${var}`
-- ''+''
-- \n
-- string + number, ....
 - Boolean
 - obj
 - array
+- Undefind, Null, NaN(NaN not a type)
+- typeof is a keyword (typeof null = obj, typeof NaN = number)
+
 
 ## function
 - how define, call or use function.
@@ -29,8 +32,3 @@ https://www.youtube.com/watch?v=2qDywOS7VAc
 - use function with event
 - Type Conversion (care full with Data Type).
 - Share and reUse function.
-
-
-# Building a Strong Foundation
-
-# Advanced Concepts
