@@ -16,6 +16,7 @@ http://vuilaptrinh.com/2020-03-23-tat-tan-tat-huong-dan-ve-use-effect/#m%E1%BB%9
 - useEffect can't check "const themeStyles = {this is obj style}"(a variable). 
 ***
 ## useRef
+http://vuilaptrinh.com/2019-06-22-su-dung-refs-trong-react/
 - use for DOM element, working with input, take previous value and current value.
 - Đừng xài ref nhiều quá
 - Đừng bao giờ đụng vô string ref
