@@ -1,7 +1,16 @@
 ## useEffect 
+http://vuilaptrinh.com/2020-03-23-tat-tan-tat-huong-dan-ve-use-effect/#m%E1%BB%97i-l%E1%BA%A7n-render-l%C3%A0-m%E1%BB%99t-gi%C3%A1-tr%E1%BB%8B-prop-v%C3%A0-state-%C4%91%E1%BB%99c-l%E1%BA%ADp
 - use went every thing change, update.
 - can use to check "window" change side.
+- carefull when working with function
+***
 ## useMemo
+### React.Memo 
+- Là một Higher order component dùng để ghi nhớ kết quả của function component, tất nhiên nếu truyền cùng một prop thì kết quả trả về sẽ là không đổi, nên có thể lấy kết quả đã nhớ trước đó. 
+### useMemo
+- Tên có vẻ giống, nhưng không giống nhau, nếu React.memo là một HOC để ghi nhớ một function component, useMemo là hàm giống như helper cho phép chỉ định: lưu lại kết quả của hàm nào và những giá trị nào sẽ làm thay đổi kết quả đó.
+***
+
 - you want a slow function not recompute every single time when render component. (just use if value actually changed).
 - don't use everywhere ,useMemo just use if that funct to slow and you don't want rerun that function.
 - because useMemo use "memoized", to compare previouse value and additional value.
@@ -9,11 +18,9 @@
 - useEffect can't check "const themeStyles = {this is obj style}"(a variable). 
 ## useRef
 - use for DOM element, working with input, take previous value and current value.
-`
 - Đừng xài ref nhiều quá
 - Đừng bao giờ đụng vô string ref
-- Dùng callback ref khi anh em đụng đến vấn đề tạo element động
-- Nếu là class component, dùng createRef an toàn nhất
-- Là function component, dùng useRef cho hợp xu thế
+- Dùng callback ref khi vấn đề tạo element động
+- Nếu là class component, dùng createRef
+- Là function component, dùng useRef
 - Dùng forwardRef khi component cha cần truy cập đến component con
-`
