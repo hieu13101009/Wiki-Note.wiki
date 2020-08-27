@@ -1,4 +1,4 @@
-### what are "Data Structures"?
+### What are "Data Structures"?
 - Manage data smt like this (arr, obj, new Map(), new Set()).
 ### Diff task require diff Data Structures.
 - Ordered list of data, duplicates allowed. (Array)
