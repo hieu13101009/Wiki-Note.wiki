@@ -5,6 +5,7 @@ http://vuilaptrinh.com/2020-03-23-tat-tan-tat-huong-dan-ve-use-effect/#m%E1%BB%9
 - carefull when working with function
 ***
 ## useMemo
+http://vuilaptrinh.com/2019-06-17-huong-dan-toi-uu-hieu-nang-react-app/
 ### React.Memo 
 - Là một Higher order component dùng để ghi nhớ kết quả của function component, tất nhiên nếu truyền cùng một prop thì kết quả trả về sẽ là không đổi, nên có thể lấy kết quả đã nhớ trước đó. 
 ### useMemo
