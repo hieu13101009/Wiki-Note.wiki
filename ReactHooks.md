@@ -25,3 +25,5 @@ http://vuilaptrinh.com/2019-06-22-su-dung-refs-trong-react/
 - Nếu là class component, dùng createRef
 - Là function component, dùng useRef
 - Dùng forwardRef khi component cha cần truy cập đến component con
+
+## useContext
