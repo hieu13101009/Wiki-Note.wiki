@@ -7,6 +7,7 @@ http://vuilaptrinh.com/2020-03-23-tat-tan-tat-huong-dan-ve-use-effect/#m%E1%BB%9
 ## useMemo
 http://vuilaptrinh.com/2019-06-17-huong-dan-toi-uu-hieu-nang-react-app/
 ### React.Memo 
+- useMemo : không trả về 1 function, mà nó chỉ trả về kết quả(là cái return đó) của function.
 - Là một Higher order component dùng để ghi nhớ kết quả của function component, tất nhiên nếu truyền cùng một prop thì kết quả trả về sẽ là không đổi, nên có thể lấy kết quả đã nhớ trước đó. 
 ### useMemo
 - Tên có vẻ giống, nhưng không giống nhau, nếu React.memo là một HOC để ghi nhớ một function component, useMemo là hàm giống như helper cho phép chỉ định: lưu lại kết quả của hàm nào và những giá trị nào sẽ làm thay đổi kết quả đó.
@@ -32,3 +33,6 @@ http://vuilaptrinh.com/2018-05-16-huong-dan-react-context-api-ke-thay-the-redux/
 - issue:
 + http://vuilaptrinh.com/2020-03-16-van-de-cua-react-context-tren-async/
 + http://vuilaptrinh.com/2020-03-08-huong-dan-su-dung-react-context-nhu-the-nao-cho-hieu-qua/
+
+## useCallback:
+- Gần giống useMemo nhưng nó trả về toàn bộ function, không phải chỉ mỗi kết quả (is return).
