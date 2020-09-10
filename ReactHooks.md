@@ -29,4 +29,6 @@ http://vuilaptrinh.com/2019-06-22-su-dung-refs-trong-react/
 ## useContext
 http://vuilaptrinh.com/2018-05-16-huong-dan-react-context-api-ke-thay-the-redux/
 - Với nhiều tầng component xếp chồng lên nhau, có thể sử dụng state, props, ... ở bất kì tầng nào, mà không cần truyền chúng xuống từ tầng, từng tầng 1.
-
+- issue:
++ http://vuilaptrinh.com/2020-03-16-van-de-cua-react-context-tren-async/
++ http://vuilaptrinh.com/2020-03-08-huong-dan-su-dung-react-context-nhu-the-nao-cho-hieu-qua/
