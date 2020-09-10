@@ -27,3 +27,6 @@ http://vuilaptrinh.com/2019-06-22-su-dung-refs-trong-react/
 - Dùng forwardRef khi component cha cần truy cập đến component con
 
 ## useContext
+http://vuilaptrinh.com/2018-05-16-huong-dan-react-context-api-ke-thay-the-redux/
+- Với nhiều tầng component xếp chồng lên nhau, có thể sử dụng state, props, ... ở bất kì tầng nào, mà không cần truyền chúng xuống từ tầng, từng tầng 1.
+
