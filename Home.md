@@ -1,3 +1,7 @@
+## Training intern
+- [BE](BE)
+- [FE](FE)
+
 ## Ghi chú học tập
 
 → Phân loại công nghệ theo lĩnh vực
