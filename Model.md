@@ -11,10 +11,10 @@ Entity - the description of some thing in your database
 ## Entities in an Home Inventory System
 
 * [] User
+* [] Item
 * [] Owner
 * [] Manufacturer
 * [] Item Type
-* [] Item
 * [] Warranty
 * [] Item Location
 * [] Item Purchase Location
