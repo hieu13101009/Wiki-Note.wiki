@@ -22,9 +22,10 @@ Every Record will have:
 
 * [] User
 * [] Item
+* [] Item Type
+* [] Comment
 * [] Owner
 * [] Manufacturer
-* [] Item Type
 * [] Warranty
 * [] Item Location
 * [] Item Purchase Location
