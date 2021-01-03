@@ -24,7 +24,6 @@ Every Record will have:
 * [] Item
 * [] Item Type
 * [] Comment
-* [] Owner
 * [] Manufacturer
 * [] Warranty
 * [] Item Location
@@ -43,12 +42,13 @@ Step 1 :
 + user_id - int
 + name - text
 + purchase_date - datetime
++ purchase_location - text
 + quantity - number
 + item_type - text
 + description - text
 + price - number
 + where_buy - text
-+ expiration - datetime
++ expiration_date - datetime
 + last_used - datetime
 + weight - number
 + length - number
@@ -56,5 +56,9 @@ Step 1 :
 + height - number
 + image_url - text
 + related_item - text
-+ sparks_joy - boolean
 
+Question:
+-  Về mặt cơ bản, có thể viết được bảng item như trên, để sử dụng vào ứng đụng được không, giải thích lý do.
+
+Step 2:
+-  Tách bảng và giải thích lý do tạo từng bảng.
