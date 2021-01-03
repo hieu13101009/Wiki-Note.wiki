@@ -30,7 +30,7 @@ Every Record will have:
 * [] Item Location
 * [] Item Purchase Location
 
-Model :
+Step 1 :
 - User: 
 + id - serial
 + email - text
