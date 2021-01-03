@@ -16,6 +16,7 @@ Every Record will have:
 - Create At - datetime
 - Updated At - datetime
 - Deleted At - datetime
++ Delete soft
 
 ## Entities in an Home Inventory System
 
