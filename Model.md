@@ -32,27 +32,29 @@ Every Record will have:
 
 Model : 
 - User: 
-+ id / serial
-+ email / text
-+ name / text
-+ password / text
++ id - serial
++ email - text
++ name - text
++ password - text
++ last_login - datetime
 
 - item:
-+ id
-+ user_id
-+ name
-+ purchase_date
-+ quantity
-+ item_type
-+ description
-+ price
-+ where_buy
-+ expiration
-+ last_used
-+ weight
-+ length
-+ width
-+ height
-+ image_url
-
++ id - serial
++ user_id - int
++ name - text
++ purchase_date - datetime
++ quantity - number
++ item_type - text
++ description - text
++ price - number
++ where_buy - text
++ expiration - datetime
++ last_used - datetime
++ weight - number
++ length - number
++ width - number
++ height - number
++ image_url - text
++ related_item - text
++ sparks_joy - boolean
 
