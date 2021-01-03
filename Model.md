@@ -32,10 +32,10 @@ Every Record will have:
 
 Model : 
 - User: 
-+ id
-+ email
-+ name
-+ password
++ id / serial
++ email / text
++ name / text
++ password / text
 
 - item:
 + id
@@ -53,4 +53,6 @@ Model :
 + length
 + width
 + height
++ image_url
+
 
