@@ -9,6 +9,7 @@ Có thể nhập thông tin, hình ảnh, mã sản phẩm, số tiền, số ti
 - Ứng dụng có tính năng thông báo đồ vật, sản phẩm sắp hết hạn sử dụng, lần cuối cùng sử dụng là bao giờ, hoặc là đã mua cách đây 6 tháng mà không mang ra sử dụng.
 
 Entity - the description of some thing in your database.
+
 Record - is the single instance of an entity
 
 ## Entities in an Home Inventory System
