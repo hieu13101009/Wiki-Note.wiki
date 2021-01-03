@@ -12,6 +12,11 @@ Entity - the description of some thing in your database.
 
 Record - is the single instance of an entity
 
+Every Record will have:
+- Create At - datetime
+- Updated At - datetime
+- Deleted At - datetime
+
 ## Entities in an Home Inventory System
 
 * [] User
@@ -22,3 +27,28 @@ Record - is the single instance of an entity
 * [] Warranty
 * [] Item Location
 * [] Item Purchase Location
+
+Model : 
+- User: 
++ id
++ email
++ name
++ password
+
+- item:
++ id
++ user_id
++ name
++ purchase_date
++ quantity
++ item_type
++ description
++ price
++ where_buy
++ expiration
++ last_used
++ weight
++ length
++ width
++ height
+
