@@ -56,7 +56,7 @@ Step 1 :
 + related_item - text
 
 Question:
-- Về mặt cơ bản, có thể viết được bảng item như trên, để sử dụng vào ứng đụng được không, giải thích lý do.
+- Về mặt cơ bản, có thể viết được bảng item như trên, để sử dụng vào ứng đụng được hay không ? giải thích lý do.
 
 Step 2:
 - Tách bảng và giải thích lý do tạo từng bảng.
