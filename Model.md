@@ -1,4 +1,3 @@
-# Model
 Eventual goal:
 
 - Một ứng dụng để quả lý đồ vật trong nhà.
