@@ -372,4 +372,4 @@ binding the style,
  * [x]Pass the mark done function down with props
  * [x]Pass the remove todo function down with props
  * [x]Create a Form Component
- * [x]xPass the add todo function down with props
+ * [x]Pass the add todo function down with props
