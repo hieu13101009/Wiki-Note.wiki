@@ -13,7 +13,6 @@
       * [x] mapDispatchToProps
   * [x] Presentational Components
 * [x] Convert a Simple Todo React app to Redux
-  * [x] yarn add redux react-redux redux-logger
   * [x] Create a basic store
     * [x] state
     * [x] reducer
