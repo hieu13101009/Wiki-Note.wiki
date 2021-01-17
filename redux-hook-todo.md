@@ -28,9 +28,3 @@
     * [x] reducer
     * [x] mapDispatchToProps
     * [x] Convert method calls to dispatch calls
-* [x] Convert a Simple Image Search React app to Redux (API calls)
-  * [x] Convert to redux...
-  * [x] Add an async action middleware
-    * [x] redux-promise-middleware
-    * [ ] redux-thunk
-    * [ ] redux-saga
