@@ -1,7 +1,3 @@
-# Intro to Redux with React
-
-* [x] What is application state?
-* [x] What is Redux?
 * [ ] Redux Diagram/Flow
   * [x] Action Creators
   * [x] Actions
