@@ -34,6 +34,3 @@
     * [x] redux-promise-middleware
     * [ ] redux-thunk
     * [ ] redux-saga
-* [ ] View a more complex example of how to organize the code
-* [ ] Try out the new Context API**
-  * [ ] https://reactjs.org/blog/2018/03/29/react-v-16-3.html
